@@ -1,0 +1,12 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send the AUBE status update, including current progress, risks and recommendations. | You (Project Manager) | Before the management committee in 3 days, at 9:00 AM |
+| Prepare and send the 3D renders of the lamps in matt brass (not copper). | Sofia | Within 5 days |
+| Produce the 3 matt brass prototypes. | Thomas | Within 10 days |
+| Contact Helena, arrange a call and confirm the order quantity: 1,500 units for launch, with up to 300 additional units delivered after launch. | You (Project Manager) | Within the next few days |
+| Confirm the exact number of glass globes needed and inform Aiko so she can secure the transport booking. | You (Project Manager) | Within 6 days |
+| Book transport for the confirmed quantity of glass globes. | Aiko | Within 6 days, after quantity confirmation |
+| Update the AUBE packaging artwork with Bazar Betelgeuse's new logo. Confirm the required file deadline and whether Helena must approve the artwork before printing. | Sofia (coordinate with You) | Before packaging files are sent to print; exact deadline to be confirmed |
+| Track the delivery of the 1,500 globes from Santraginus Glass and coordinate assembly and transport to the client's warehouses. | Thomas and Aiko | Delivery in 23 days; assembly takes 2 weeks and transport takes 3 days |
+| Coordinate the delivery of the additional 300 glass globes with Santraginus Glass and plan the separate shipment. | Thomas and Aiko | The additional 300 globes will arrive one week after the first delivery. |
+| Coordinate the assembly and separate delivery of the additional 300 lamps after the launch. | Thomas and Aiko | One week after the launch. |
